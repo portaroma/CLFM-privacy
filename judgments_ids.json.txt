@@ -1,0 +1,1 @@
+[{"id":"EU-001","jurisdiction":"EU","text":"Sample EU judgment text"}]
